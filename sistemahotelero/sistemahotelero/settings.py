@@ -78,10 +78,17 @@ WSGI_APPLICATION = 'sistemahotelero.wsgi.application'
 
 #Configuración de base de datos en este caso PostgreSQL
 
+#Se debe configurar de acuerdo a lo que sea necesario cambiar
+#nombre de base de datos, contraseña y nombre de la base de datos
+
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": "sistemahotel",
+        "USER": "postgres",
+        "PASSWORD": "1234",
+        "HOST": "localhost",
+        "PORT": "5432",
     }
 }
 
